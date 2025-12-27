@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 質問・ディスカッション
+    url: https://github.com/ogiharadevelopment/ZIPPEST/discussions
+    about: 使用方法の質問や一般的なディスカッションはこちら
+  - name: 📖 ドキュメント
+    url: https://github.com/ogiharadevelopment/ZIPPEST#readme
+    about: プロジェクトのドキュメントを確認
+

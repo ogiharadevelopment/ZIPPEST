@@ -1,0 +1,116 @@
+name: 🐛 バグ報告
+description: バグを報告する
+title: "[バグ] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        バグ報告ありがとうございます。以下の情報を記入してください。
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: オペレーティングシステム
+      description: 使用しているOSを選択してください
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - その他
+    validations:
+      required: true
+
+  - type: input
+    id: python_version
+    attributes:
+      label: Pythonバージョン
+      description: `python --version` の結果を入力してください
+      placeholder: 例: Python 3.9.7
+    validations:
+      required: true
+
+  - type: input
+    id: sevenzip_version
+    attributes:
+      label: 7-Zipバージョン
+      description: 7-Zipのバージョンを入力してください（わかる場合）
+      placeholder: 例: 7-Zip 25.01
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 実行モード
+      description: どのモードで実行していましたか？
+      options:
+        - GUIモード
+        - CLIモード
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: バグの説明
+      description: バグの内容を詳しく説明してください
+      placeholder: 何が起こりましたか？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: バグを再現するための手順を記入してください
+      placeholder: |
+        1. '...' を実行
+        2. '...' をクリック
+        3. エラーが発生
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待される動作
+      description: 本来どのような動作が期待されていましたか？
+      placeholder: 正常な場合、このように動作するはずです...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動作
+      description: 実際にはどのような動作をしましたか？
+      placeholder: 実際には、このように動作しました...
+    validations:
+      required: true
+
+  - type: textarea
+    id: error_message
+    attributes:
+      label: エラーメッセージ
+      description: エラーメッセージがあれば貼り付けてください
+      placeholder: エラーメッセージをここに貼り付け...
+      render: shell
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: ログ
+      description: ログがあれば貼り付けてください（機密情報は削除してください）
+      placeholder: ログをここに貼り付け...
+      render: shell
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 追加情報
+      description: その他、関連する情報があれば記入してください
+      placeholder: スクリーンショット、環境設定など...
+

@@ -259,5 +259,14 @@ python zippest.py -i "path" --7z-path "/usr/local/bin/7z"
 
 ## 貢献
 
-バグ報告や機能要望はIssueでお願いします。プルリクエストも歓迎します。
+バグ報告や機能要望は[Issues](https://github.com/ogiharadevelopment/ZIPPEST/issues)でお願いします。プルリクエストも歓迎します。
+
+### バグ報告・機能要望の方法
+
+1. [Issues](https://github.com/ogiharadevelopment/ZIPPEST/issues)ページにアクセス
+2. 「New issue」をクリック
+3. 「🐛 バグ報告」または「💡 機能要望」を選択
+4. フォームに必要事項を記入して送信
+
+フォームに沿って情報を提供していただくことで、より迅速に対応できます。
 
