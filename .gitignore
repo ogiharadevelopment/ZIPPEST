@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# プロジェクト固有
+# パスワードリストファイル（機密情報を含むため絶対にコミットしない）
+password_list.txt
+password_list.csv
+password_list.json
+*.txt
+*.csv
+*.json
+# ただし、examplesフォルダ内のサンプルファイルは除外しない
+!examples/**/*.txt
+!examples/**/*.csv
+!examples/**/*.json
+
+# テスト用の出力フォルダ
+*_encrypted/
+解凍_*/
+test_output/
+test_input/
+
+# ログファイル
+*.log
+error_log.txt
+
+# ビルド関連
+build/
+dist/
+*.spec
+
+# 7zファイル（テスト用のものは除外）
+*.7z
+# ただし、examplesフォルダ内のサンプルファイルは除外しない
+!examples/**/*.7z
